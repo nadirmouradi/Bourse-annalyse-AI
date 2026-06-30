@@ -1,0 +1,13 @@
+Flask
+Flask-Cors
+Flask-SQLAlchemy
+SQLAlchemy
+psycopg2-binary
+python-dotenv
+PyJWT
+pandas
+numpy
+scikit-learn
+statsmodels
+curl_cffi
+groq
