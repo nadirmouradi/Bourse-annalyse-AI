@@ -1,0 +1,13 @@
+node_modules/
+__pycache__/
+.env
+instance/
+*.db
+*.sqlite
+*.sqlite3
+.DS_Store
+*.pyc
+.vscode/
+.idea/
+dist/
+build/
